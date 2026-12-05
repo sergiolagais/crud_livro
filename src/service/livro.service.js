@@ -30,7 +30,7 @@ async function updateLivroService(id, livroAlterado) {
 
     const livroRetorno = await livroRepository.updateLivroRepository(id, livroAlterado);
 
-    if (!livroRepositoryRetorno) {
+    if (!livroRetorno) {
         throw new Error("Erro ao atualizar o curso!");
     }
 

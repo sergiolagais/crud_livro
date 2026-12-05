@@ -87,7 +87,7 @@ function updateLivroRepository(id, livroAlterado) {
                 genero  = ?,
                 editora = ?
             WHERE id_livro = ?`,
-            [livro, autor, genero, editora, id],
+            [titulo, autor, genero, editora, id],
             (error) => {
                 if (error) {
                     reject(error);
